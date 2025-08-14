@@ -1,0 +1,6 @@
+Types of communications in computer language:
+
+programming language
+markup language
+query language
+machine language

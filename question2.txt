@@ -1,0 +1,5 @@
+Python variable is defined as it is used to store the data
+
+variable example:
+name = "My name is VIVEK"
+ Here name is a variable

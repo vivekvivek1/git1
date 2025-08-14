@@ -1,0 +1,5 @@
+Programing Language:
+
+A programming language is a formal constructed language designed to communicate instructions to a machine, 
+particularly a computer.
+Used to write software that tells the computer what to do
